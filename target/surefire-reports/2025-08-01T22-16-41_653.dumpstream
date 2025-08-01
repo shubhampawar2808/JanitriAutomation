@@ -1,0 +1,5 @@
+# Created at 2025-08-01T22:16:42.308
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Shubham\JanitriAutomation\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
